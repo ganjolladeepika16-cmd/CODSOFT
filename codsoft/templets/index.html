@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ user.name }} | Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header class="hero">
+        <h1 class="glow-text">{{ user.name }}</h1>
+        <p class="subtitle">B.Tech CSE | {{ user.college }}</p>
+        <div class="contact-bar">
+            <span>{{ user.email }}</span> | <span>{{ user.phone }}</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h2>Academic Profile</h2>
+            <div class="glass-card">
+                <h3>Bachelors of Technology (2024-2028)</h3>
+                <p><strong>{{ user.college }}</strong></p>
+                <p>Academic Score: <span class="highlight">{{ user.cgpa }} CGPA</span></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                {% for lang in user.languages %}
+                <span class="skill-tag">{{ lang }}</span>
+                {% endfor %}
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Certifications</h2>
+            <div class="grid">
+                {% for cert in certs %}
+                <div class="cert-card">
+                    <h4>{{ cert.title }}</h4>
+                    <p class="provider">{{ cert.provider }}</p>
+                    <p>{{ cert.details }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 {{ user.name }} | CodSoft Internship</p>
+    </footer>
+
+</body>
+</html>

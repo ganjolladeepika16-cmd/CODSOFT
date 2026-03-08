@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro-Calc Elite Light</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="calc-wrapper">
+        <div class="screen">
+            <div id="prev-op"></div>
+            <div id="current-op">0</div>
+        </div>
+        <div class="grid">
+            <button class="btn func-btn" onclick="clearAll()">AC</button>
+            <button class="btn func-btn" onclick="deleteDigit()">DEL</button>
+            <button class="btn op-btn" onclick="setOperator('/')">÷</button>
+            <button class="btn op-btn" onclick="setOperator('*')">×</button>
+            
+            <button class="btn num" onclick="appendNumber('7')">7</button>
+            <button class="btn num" onclick="appendNumber('8')">8</button>
+            <button class="btn num" onclick="appendNumber('9')">9</button>
+            <button class="btn op-btn" onclick="setOperator('-')">−</button>
+            
+            <button class="btn num" onclick="appendNumber('4')">4</button>
+            <button class="btn num" onclick="appendNumber('5')">5</button>
+            <button class="btn num" onclick="appendNumber('6')">6</button>
+            <button class="btn op-btn" onclick="setOperator('+')">+</button>
+            
+            <button class="btn num" onclick="appendNumber('1')">1</button>
+            <button class="btn num" onclick="appendNumber('2')">2</button>
+            <button class="btn num" onclick="appendNumber('3')">3</button>
+            <button class="btn eq-btn" onclick="compute()">=</button>
+            
+            <button class="btn num double-width" onclick="appendNumber('0')">0</button>
+            <button class="btn num" onclick="appendNumber('.')">.</button>
+        </div>
+    </div>
+
+    <div class="history-panel">
+        <div class="history-header">
+            <h3>History</h3>
+            <button class="history-clear" onclick="clearHistory()">Clear</button>
+        </div>
+        <div id="history-list"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

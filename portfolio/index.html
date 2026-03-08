@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganjolla Deepika | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">GD</div>
+            <ul>
+                <li><a href="#about" class="vibrate-link">About</a></li>
+                <li><a href="#skills" class="vibrate-link">Skills</a></li>
+                <li><a href="#education" class="vibrate-link">Education</a></li>
+                <li><a href="#contact" class="vibrate-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <img src="photo.jpeg" alt="Ganjolla Deepika" class="profile-img">
+            <h1>Ganjolla Deepika</h1>
+            <p class="tagline">B.Tech Computer Science Engineering Student</p>
+            <p class="bio">
+                I am a dedicated B.Tech student at Madanapalle Institute of Technology & Science. 
+                With a strong foundation in Python and C, I am passionate about 
+                Software Engineering and solving complex technical challenges through innovative coding solutions.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section gray-bg">
+        <div class="container">
+            <h2>Technical & Interpersonal Skills</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <p>Python, C, English, Telugu, Urdu</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Core Concepts</h3>
+                    <p>Data Structures, Algorithms, Software Engineering, Windows OS</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Professional</h3>
+                    <p>Decision Making, Analytic Skills, Management & Coordination</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2>Academic Journey</h2>
+            <div class="edu-timeline">
+                <div class="edu-card highlight">
+                    <h3>B.Tech - Computer Science Engineering</h3>
+                    <p>Madanapalle Institute of Technology & Science</p>
+                    <p>Session: 2024-2028 | <span class="score">8.2 CGPA</span></p>
+                </div>
+                <div class="edu-card">
+                    <h3>Intermediate (APBIE)</h3>
+                    <p>Narayana Junior College, Tirupati</p>
+                    <p>Session: 2022-2024 | <span class="score">90%</span></p>
+                </div>
+                <div class="edu-card">
+                    <h3>Matriculation (SSC)</h3>
+                    <p>AP Model School</p>
+                    <p>Session: 2021-2022 | <span class="score">85.16%</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section gray-bg">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <strong>Email</strong>
+                    <p><a href="mailto:ganjolladeepika16@gmail.com" class="vibrate-link">ganjolladeepika16@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <strong>Phone</strong>
+                    <p>+91 93919219430</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Location</strong>
+                    <p>Kalikiri, Annamaya District, AP</p>
+                </div>
+            </div>
+            
+            <div class="button-container">
+                <a href="resume-d.docx" class="btn vibrate-link" download>Download Full Resume (PDF)</a>
+                <br><br>
+                <a href="https://www.linkedin.com/in/ganjolla-deepika-aa752732b" target="_blank" class="vibrate-link linkedin-text">View LinkedIn Profile</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ganjolla Deepika. ISTE Member. Made with Passion.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.vibrate-link').forEach(btn => {
+            btn.addEventListener('click', () => {
+                if ('vibrate' in navigator) {
+                    navigator.vibrate(60); // 60ms subtle vibration
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

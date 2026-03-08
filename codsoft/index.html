@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavender Lace | Elegance in every crumb</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Lavender <span>Lace</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button class="cta-nav" onclick="openOrder()">Order Now</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-rectangle animate-up">
+            <div class="badge">Est. 2026</div>
+            <h1>Artisan Bakes & <br><span>Custom Creations</span></h1>
+            <p>From fluffy golden buns to elegant tiered cakes, we bring your dessert dreams to life with a touch of lavender magic.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn-outline">Browse Menu</a>
+                <button class="btn-solid" onclick="openOrder()">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="cycle-section">
+        <h2 class="section-title">Our Daily Collections</h2>
+        <div class="cycle-container">
+            <div class="cycle-card">
+                <div class="cycle-image">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Butter Croissants">
+                </div>
+                <div class="cycle-text">
+                    <span class="category-tag">Bakery</span>
+                    <h3>Butter Croissants</h3>
+                    <p>Golden, flaky layers made with premium French butter and baked fresh every morning.</p>
+                </div>
+            </div>
+
+            <div class="cycle-card reverse">
+                <div class="cycle-image">
+                    <img src="slik.jpeg" alt="Silk Macarons">
+                </div>
+                <div class="cycle-text">
+                    <span class="category-tag">Pastry</span>
+                    <h3>Silk Macarons</h3>
+                    <p>Delicate almond shells paired with our signature lavender-infused white chocolate ganache.</p>
+                </div>
+            </div>
+
+            <div class="cycle-card">
+                <div class="cycle-image">
+                    <img src="ra.jpeg" alt="Rustic Sourdough">
+                </div>
+                <div class="cycle-text">
+                    <span class="category-tag">Bakery</span>
+                    <h3>Rustic Sourdough</h3>
+                    <p>Stone-baked with a 24-hour fermentation process for a perfect, crackling crust.</p>
+                </div>
+            </div>
+
+            <div class="cycle-card reverse">
+                <div class="cycle-image">
+                    <img src="c.jpeg" alt="Celebration Cakes">
+                </div>
+                <div class="cycle-text">
+                    <span class="category-tag">Pastry</span>
+                    <h3>Celebration Cakes</h3>
+                    <p>Bespoke tiered cakes designed for weddings and your most cherished milestones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2 class="section-title">What Our Guests Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"The Lavender Macarons are a revelation. They are almost too beautiful to eat!"</p>
+                <span class="client-name">— Sophia R.</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"The lace detailing on our wedding cake was breathtaking. Truly artisan work."</p>
+                <span class="client-name">— James L.</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Reminds me of bakeries in Paris. Best sourdough in the city!"</p>
+                <span class="client-name">— Elena M.</span>
+            </div>
+        </div>
+    </section>
+
+    <div id="orderOverlay" class="overlay">
+        <div class="modal-box">
+            <span class="close-x" onclick="closeOrder()">&times;</span>
+            <h2>Order Your Treats</h2>
+            <div class="modal-body">
+                <p>Contact us to place your custom order:</p>
+                <p class="phone-display"><strong>+1 (555) 123-4567</strong></p>
+                <p class="email-display">hello@lavenderandlace.com</p>
+                <button class="btn-solid-large" onclick="window.location.href='tel:15551234567'">Call to Order</button>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2>Lavender <span>Lace</span></h2>
+                <p>Elegance in every crumb.</p>
+            </div>
+            <div class="footer-info">
+                <h3>Contact Us</h3>
+                <p><strong>Address:</strong> 123 Pastry Avenue, Sweet City</p>
+                <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                <p><strong>Email:</strong> hello@lavenderandlace.com</p>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Our Journey</h3>
+                <div class="social-links">
+                    <a href="#">Instagram</a> • <a href="#">Pinterest</a> • <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">© 2026 Lavender Lace. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function openOrder() {
+            document.getElementById('orderOverlay').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+        function closeOrder() {
+            document.getElementById('orderOverlay').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        window.onclick = function(e) {
+            if (e.target == document.getElementById('orderOverlay')) closeOrder();
+        }
+    </script>
+</body>
+</html>
